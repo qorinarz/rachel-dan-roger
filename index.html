@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Undangan Rachel & Roger</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- COVER PAGE -->
+  <section id="cover" class="page active">
+    <div class="overlay"></div>
+    <div class="content">
+      <img src="ornamen.png" class="ornamen" alt="ornamen jawa">
+      <h1 class="judul">Undangan Pernikahan</h1>
+      <h2 class="mempelai">Rachel & Roger</h2>
+      <p class="tanggal">1 Januari 2026</p>
+      <button id="openBtn">💌 Buka Undangan</button>
+    </div>
+  </section>
+
+  <!-- MAIN PAGE -->
+  <section id="main" class="page">
+    <div class="overlay"></div>
+    <div class="content">
+      <h2 class="subjudul">Dengan penuh cinta,</h2>
+      <p>Kami mengundang Bapak/Ibu/Saudara/i untuk hadir dalam acara pernikahan kami.</p>
+
+      <div class="acara">
+        <h3>🕌 Akad Nikah</h3>
+        <p>1 Januari 2026 | 08:00 WIB</p>
+        <p>Gedung Joglo Tradisional, Yogyakarta</p>
+
+        <h3>🎉 Resepsi</h3>
+        <p>1 Januari 2026 | 11:00 WIB</p>
+        <p>Gedung Joglo Tradisional, Yogyakarta</p>
+      </div>
+
+      <!-- Countdown -->
+      <div id="countdown">
+        <div><span id="days"></span><p>Hari</p></div>
+        <div><span id="hours"></span><p>Jam</p></div>
+        <div><span id="minutes"></span><p>Menit</p></div>
+        <div><span id="seconds"></span><p>Detik</p></div>
+      </div>
+
+      <!-- Lokasi -->
+      <div class="lokasi">
+        <a href="https://maps.google.com" target="_blank">📍 Lihat Lokasi di Google Maps</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Musik -->
+  <audio id="bg-music" loop>
+    <source src="lagu.mp3" type="audio/mpeg">
+  </audio>
+</body>
+</html>
